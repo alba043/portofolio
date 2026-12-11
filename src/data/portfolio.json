@@ -1,0 +1,18 @@
+{
+  "name": "Alba",
+  "headline": "Building Minecraft servers",
+  "description": "Server moderation, community management, and development for Minecraft.",
+  "hiring_message": "Message me on Discord with your server name, the role you’re hiring for, and what you need help with. If you have a timeline or budget in mind, include it in your message.",
+  "discord_username": "cixp_",
+  "experience": [
+    { "server": "UnitedSMP", "rank": "Owner", "role": "Ownership", "start_month": "12", "start_year": 2026, "ongoing": true, "discord_members": 400 },
+    { "server": "HawkSMP", "rank": "Moderator", "role": "Staffing", "start_month": "12", "start_year": 2026, "ongoing": true, "discord_members": 8000 },
+    { "server": "IditiSMP", "rank": "Jr Moderator", "role": "Staffing", "start_month": "11", "start_year": 2026, "ongoing": true, "discord_members": 2200 },
+    { "server": "PigFFA", "rank": "Sr Helper + Ticket Manager", "role": "Staffing", "start_month": "10", "start_year": 2026, "ongoing": true, "discord_members": 8500 },
+    { "server": "MC Central", "rank": "Owner", "role": "Ownership", "start_month": "06", "start_year": 2026, "ongoing": true, "discord_members": 3000 },
+    { "server": "OnlyVanilla", "rank": "Lead Developer", "role": "Development", "start_month": "09", "start_year": 2026, "end_month": "11", "end_year": 2026, "ongoing": false, "discord_members": 900 },
+    { "server": "Copperbot", "rank": "Founder & Lead Developer", "role": "Ownership", "start_month": "09", "start_year": 2026, "end_month": "11", "end_year": 2026, "ongoing": false, "discord_members": 200 },
+    { "server": "PrismSMP", "rank": "Owner", "role": "Ownership", "start_month": "04", "start_year": 2026, "end_month": "06", "end_year": 2026, "ongoing": false, "discord_members": 600 },
+    { "server": "UnstableSMP Recreation", "rank": "Owner", "role": "Ownership", "start_month": "12", "start_year": 2025, "end_month": "06", "end_year": 2026, "ongoing": false, "discord_members": 6000 }
+  ]
+}

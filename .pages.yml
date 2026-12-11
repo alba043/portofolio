@@ -1,0 +1,49 @@
+components:
+  month:
+    type: select
+    options:
+      values:
+        - { value: '01', label: January }
+        - { value: '02', label: February }
+        - { value: '03', label: March }
+        - { value: '04', label: April }
+        - { value: '05', label: May }
+        - { value: '06', label: June }
+        - { value: '07', label: July }
+        - { value: '08', label: August }
+        - { value: '09', label: September }
+        - { value: '10', label: October }
+        - { value: '11', label: November }
+        - { value: '12', label: December }
+content:
+  - name: portfolio
+    label: Portfolio
+    type: file
+    path: src/data/portfolio.json
+    operations: false
+    fields:
+      - { name: name, label: Display name, type: string, required: true }
+      - { name: headline, label: Banner headline, type: string, required: true }
+      - { name: description, label: Banner description, type: text, required: true }
+      - { name: hiring_message, label: Hiring message, type: text, required: true }
+      - { name: discord_username, label: Discord username, type: string, required: true }
+      - name: experience
+        label: Experience timeline
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: '{server} · {rank}' }
+        fields:
+          - { name: server, label: Server name, type: string, required: true }
+          - { name: rank, label: Rank or title, type: string, required: true }
+          - name: role
+            label: Role
+            type: select
+            required: true
+            options:
+              values: [Staffing, Ownership, Development]
+          - { name: start_month, label: Start month, component: month, required: true }
+          - { name: start_year, label: Start year, type: number, required: true, options: { min: 2009, max: 9999 } }
+          - { name: ongoing, label: Still working there, type: boolean, default: true }
+          - { name: end_month, label: End month, component: month, description: 'Leave blank for an ongoing position.' }
+          - { name: end_year, label: End year, type: number, options: { min: 2009, max: 9999 } }
+          - { name: discord_members, label: Discord members, type: number, options: { min: 0, max: 9007199254740991 } }

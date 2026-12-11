@@ -1,74 +1,22 @@
-# Cixp Portofolio
+# Alba’s Minecraft portfolio
 
-A black and red personal portfolio for Cixp built with Vite and React. The site focuses on Discord staff experience, moderation, administration, community management, development roles, and contact information.
+[View the portfolio](https://alba043.github.io/portofolio/)
 
-Published site:
+## Edit the portfolio
 
-```text
-https://alba043.github.io/portofolio/
-```
+1. Sign in to [Pages CMS](https://app.pagescms.org/) with the `alba043` GitHub account.
+2. Install the Pages CMS GitHub App for **Only select repositories** and choose `alba043/portofolio`.
+3. Open **Portfolio** on the `main` branch to edit the introduction, timeline, hiring message, and Discord username.
+4. Save to publish the changes through GitHub Pages. The deployment progress appears on the repository’s **Actions** tab.
 
-## Features
+To keep editing owner-only, keep repository write access and Pages CMS collaborator invitations limited to the owner.
 
-- Black and red interface with animated effects
-- Responsive hero with profile mark, staff experience cards, skills, about notes, contact, and footer
-- Data-driven portfolio text in `src/data/portfolioData.js`
-- Discord username copy button and server invite link
-- Reduced-motion support
-- GitHub Pages deployment through GitHub Actions
+## Develop locally
 
-## Run Locally
-
-```bash
+```sh
+npm ci
 npm run dev
-```
-
-PowerShell may block `npm.ps1` on this machine. If that happens, use:
-
-```bash
-npm.cmd run dev
-```
-
-## Build
-
-```bash
 npm run build
 ```
 
-PowerShell-safe version:
-
-```bash
-npm.cmd run build
-```
-
-## Deploy
-
-Push to `main`. GitHub Actions builds the Vite app and publishes `dist` to the `gh-pages` branch.
-
-An owner or admin of `alba043/portofolio` must enable GitHub Pages once in repository settings:
-
-- Source: `Deploy from a branch`
-- Branch: `gh-pages`
-- Folder: `/ (root)`
-
-## Lint
-
-```bash
-npm run lint
-```
-
-PowerShell-safe version:
-
-```bash
-npm.cmd run lint
-```
-
-## Edit Portfolio Content
-
-Edit `src/data/portfolioData.js` to update:
-
-- Hero text
-- Staff experience cards
-- Skills
-- Server history
-- Contact text
+The public page is generated from `src/data/portfolio.json`. GitHub Actions builds and deploys it whenever `main` changes. The GitHub Pages source is **GitHub Actions**.
